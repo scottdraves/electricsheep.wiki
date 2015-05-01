@@ -1,16 +1,16 @@
-=Electric Sheep Frequently Asked Questions= 
+#Electric Sheep Frequently Asked Questions
 
-===Top Questions=== 
+###Top Questions 
  * [FAQ#Getting_Sheep Why don't I see any sheep, or just one or two sheep?]
  * [FAQ#Problems_with_Old_Laptops_and_PCs Does it crash on your old PC?]
  * [FAQ#Credit_Vanishes_or_Missing I don't see my name on the credit page, am I rendering?]
  * [FAQ#Not_Rendering Why don't I render?]
  * [FAQ#Security_and_Viruses Do the Sheep put my computer at risk to viruses?]
  * [FAQ#BitTorrent Why not use BitTorrent?]
-<p><br>
+
 ----
-<p><br>
-==Getting Sheep==
+
+#Getting Sheep
 
 Are you not getting enough sheep? If you just installed the software your cache directory is empty, the client needs to download its first sheep. Leave the screen saver running overnight (make sure to disable power settings that might hibernate your computer).
 
@@ -18,7 +18,7 @@ The server is heavily loaded, it might take some time before it downloads many s
 
 If you have a laptop make sure the power saving settings are not turning off the screen-saver.
 
-===Manual Download=== 
+###Manual Download
 
 If you don't want to wait, you can download and install some sheep manually. There are two ways to do this:
 
