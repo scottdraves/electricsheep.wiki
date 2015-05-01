@@ -74,9 +74,9 @@ The screensaver client does access a number of servers over the internet, in ord
 <p><br>
 ----
 <p><br>
-==BitTorrent==
+##BitTorrent
 
-===Why not use BitTorrent to download the sheep?===
+###Why not use BitTorrent to download the sheep?
 
 We tried that already and only 10-15% of our users were able to seed, which wasn't enough to make it work. Instead we are focusing on the HTTP which is much more reliable, and adding a subscription system to pay for our bandwidth. Our goal is to keep it free for everyone, and at the same time make it sustainable ie pay our own bills. This is the [http://en.wikipedia.org/wiki/Freemium freemium] model.
 
