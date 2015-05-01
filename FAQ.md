@@ -28,20 +28,20 @@ If you don't want to wait, you can download and install some sheep manually. The
 <p><br>
 ----
 <p><br>
-==Problems with Old Laptops and PCs==
+##Problems with Old Laptops and PCs
 
 If on Windows, Electric Sheep crashes instantly when run, try turning on "Direct Draw" in the advanced settings tab. If that doesn't work, turn on logging then check the log file (in Windows it is in C:\Documents and Settings\All Users\Application Data\ElectricSheep\Logs). If you get 'Failed to create Direct3D 9 device', your graphics chipset probably can't run it.
 <p><br>
 ----
 <p><br>
-==Credit Vanishes or Missing==
+##Credit Vanishes or Missing
 
 The [http://v2d7c.sheepserver.net/cgi/status.cgi?&detail=credit credits page] only tallies the contributions to the current flock. Your credit dies with the sheep. If it's downloading your client is probably rendering fine.
 
 There's also a bug in how the server tallies renders where only 1 in 4 frames is counted. That's a lot, but it is fair, so it should not affect the ranking.
 
 <p><br>
-==Not Rendering==
+##Not Rendering
 
 Most of the time, most users do not render.  This is fine, don't worry about it.  We have so many users that there is not enough work for everyone at all times, so most computers are idle.  This is good, as it means it uses less power and is greener!    In order to make it onto the leader-board you need persistence and luck.
 <p>
@@ -49,25 +49,26 @@ Sometimes when we are doing a high-definition render, then the network will be s
 <p><br>
 ----
 <p><br>
-==Security and Viruses==
+##Security and Viruses
 
-===Do the Sheep put my computer at risk to viruses?=== 
+###Do the Sheep put my computer at risk to viruses?
 
 Nobody's had any problems, and the Linux version was audited by a security company, so I think it's safe.  The Electric Sheep is listed on [http://www.nonags.com/ nonags.com], which screens its content for spam and virus risks.  However, I cannot guarantee that a criminal hasn't broken into my web site and infected the installer. Anytime you download and run software from the internet there's a risk.
 
 Some people have reported that their firewall alerted on the Sheep, but that was an old version many years ago that had P2P networking.  We think that confused some security software.
 
-===Does it share or use any information from my computer?===
+###Does it share or use any information from my computer?
 
 No it does not violate your privacy in any way.  The only data sent to the server are your votes (if you choose to). And the rendered frames, which are made according to instructions received on the server, and are the same no matter who would have done them.
 
-===What does it do over the network, and what servers does it contact?===
+###What does it do over the network, and what servers does it contact?
 
 The screensaver client does access a number of servers over the internet, in order to coordinate the work of creating the sheep, as well as downloading them.  It uses the HTTP protocol over port 80, which is quite generic and standard.  You can set a proxy in the settings dialog as needed.  Since it only makes outgoing connections, you shouldn't need to configure any firewall you might have.  But if you are curious, or you use something like the Little Snitch to monitor and control your network access, the domain names and IP#s used are listed here:
 
-|| number || name || 
-|| 74.207.242.239 || {{{*}}}.sheepserver.net ||
-|| 207.241.{{{*}}}.{{{*}}} || {{{*}}}.us.archive.org ||
+| number | name |
+|--------|------| 
+| 74.207.242.239 | {{{*}}}.sheepserver.net |
+| 207.241.{{{*}}}.{{{*}}} | {{{*}}}.us.archive.org |
 
 
 <p><br>
