@@ -67,8 +67,8 @@ The screensaver client does access a number of servers over the internet, in ord
 
 | number | name |
 |--------|------| 
-| 74.207.242.239 | *.sheepserver.net |
-| 207.241.*.* | {{{*}}}.us.archive.org |
+| 74.207.242.239 | &#42;.sheepserver.net |
+| 207.241.&#42;.&#42; | &#42;.us.archive.org |
 
 
 <p><br>
