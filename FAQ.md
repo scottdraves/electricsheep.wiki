@@ -2,7 +2,7 @@
 
 ###Top Questions 
  * [Why don't I see any sheep, or just one or two sheep?](https://github.com/scottdraves/electricsheep/wiki/FAQ#getting-sheep)
- * [FAQ#Problems_with_Old_Laptops_and_PCs Does it crash on your old PC?]
+ * [Does it crash on your old PC?](https://github.com/scottdraves/electricsheep/wiki/FAQ#problems-with-old-laptops-and-pcs)
  * [FAQ#Credit_Vanishes_or_Missing I don't see my name on the credit page, am I rendering?]
  * [FAQ#Not_Rendering Why don't I render?]
  * [FAQ#Security_and_Viruses Do the Sheep put my computer at risk to viruses?]
