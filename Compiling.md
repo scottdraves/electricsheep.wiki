@@ -1,4 +1,4 @@
-==Getting the Source== 
+##Getting the Source## 
 The project source is hosted at Source Forge, on the [[http://sourceforge.net/projects/electricsheep/|Electric Sheep]] project page, and is available through the [[http://sourceforge.net/svn/?group_id=68853|Subversion repository]]. If you browse the repository you will see that there are five folders under trunk. Their names and use are as follows:
 * client - the reference client, for linux
 * client_generic - new Windows client, also runs under Linux, intended to be portable
@@ -7,8 +7,8 @@ The project source is hosted at Source Forge, on the [[http://sourceforge.net/pr
 * server - old version of the server
 The long term goal is to make client_generic a cross-platform build, which targets a number of platforms, including MacOS X which is currently being managed as a separate build.
 
-==Building on MS-Windows== 
-{{{
+##Building on MS-Windows## 
+```
 Install TortoiseSVN.
 Checkout ES svn to c:\esmsvc (https://electricsheep.svn.sourceforge.net/svnroot/electricsheep/trunk/client_generic)
 Install Microsoft DirectX SDK (February 2010)
@@ -72,15 +72,15 @@ Use .bat script (http://electricsheep.org/prepare_libs.bat) to create .lib files
 
 Now you can build C:\esmsvc\MSVC\electricsheep.sln (main program) and/or C:\esmsvc\MSVC\SettingsGUI\SettingsGUI.sln (settings gui)
 Using installer from C:\esmsvc\InstallerMSVC will build installer package, after you copy appropriate files from DirectX SDK redist folder.
-}}}
+```
 
-==Building on Linux== 
+##Building on Linux## 
  * Development has moved over to client_generic
  * The current client is part of debian and ubuntu: http://packages.debian.org/sid/electricsheep http://packages.ubuntu.com/lucid/electricsheep so you can use the source from their package systems.
  * Or use http://electricsheep.org/makesheep.sh to build from our SVN.
  * See [http://community.electricsheep.org/node/271 forum]
 
-==Building on MacOS X== 
+##Building on MacOS X## 
  * Open client_generic/MacBuild/ElectricSheep-Xcode3.xcodeproj into Xcode 3.1.X (you need at least 10.5 for running it)
   * Or Open client_generic/MacBuild/ElectricSheep.xcodeproj into Xcode 4 (this will not build for macos 10.4)
  * Target "ElectricSheepTestingApp" builds standalone application and "Screen Saver" one builds (wait for it...) screen saver module.
