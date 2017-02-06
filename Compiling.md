@@ -1,10 +1,10 @@
-##Building on Linux## 
-* sudo apt-get install subversion autoconf libtool libgtk2.0-dev libgl1-mesa-dev libavcodec-dev libavformat-dev libswscale-dev liblua5.1-0-dev libcurl4-openssl-dev libxml2-dev libjpeg8-dev libgtop2-dev libboost-dev libboost-filesystem-dev libboost-thread-dev libtinyxml-dev freeglut3-dev glee-dev
+##Building on Linux
+* `sudo apt-get install subversion autoconf libtool libgtk2.0-dev libgl1-mesa-dev libavcodec-dev libavformat-dev libswscale-dev liblua5.1-0-dev libcurl4-openssl-dev libxml2-dev libjpeg8-dev libgtop2-dev libboost-dev libboost-filesystem-dev libboost-thread-dev libtinyxml-dev freeglut3-dev glee-dev`
 * install wxWidgets 3.0
 * install from flam3 (./configure; make; sudo make install), and then:
 * Checkout client source and then ./autogen.sh; ./configure; make; sudo make install
 
-##Building on MacOS X## 
+##Building on Mac OS X
  * Open client_generic/MacBuild/ElectricSheep-Xcode3.xcodeproj into Xcode 3.1.X (you need at least 10.5 for running it)
   * Or Open client_generic/MacBuild/ElectricSheep.xcodeproj into Xcode 4 (this will not build for macos 10.4)
  * Target "ElectricSheepTestingApp" builds standalone application and "Screen Saver" one builds (wait for it...) screen saver module.
@@ -15,7 +15,7 @@
  * For Release Configuration it will be build directly in the build folder at the same level as a project
  * The all 32-bit targets are build using 10.4u SDK as a minimum system. 64-bit ones for 10.6 will be 10.6 minimum (64-bit screen saver exists only there).
 
-##Building on MS-Windows## 
+##Building on MS-Windows
 ```
 Install TortoiseSVN.
 Checkout ES svn to c:\esmsvc (https://electricsheep.svn.sourceforge.net/svnroot/electricsheep/trunk/client_generic)
