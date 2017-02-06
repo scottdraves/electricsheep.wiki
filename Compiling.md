@@ -1,7 +1,7 @@
 ##Building on Linux
 * `sudo apt-get install subversion autoconf libtool libgtk2.0-dev libgl1-mesa-dev libavcodec-dev libavformat-dev libswscale-dev liblua5.1-0-dev libcurl4-openssl-dev libxml2-dev libjpeg8-dev libgtop2-dev libboost-dev libboost-filesystem-dev libboost-thread-dev libtinyxml-dev freeglut3-dev glee-dev`
 * install wxWidgets 3.0
-* install from flam3 (./configure; make; sudo make install), and then:
+* install from [flam3](https://github.com/scottdraves/flam3) (./configure; make; sudo make install), and then:
 * Checkout client source and then ./autogen.sh; ./configure; make; sudo make install
 
 ##Building on Mac OS X
