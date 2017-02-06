@@ -75,10 +75,10 @@ Using installer from C:\esmsvc\InstallerMSVC will build installer package, after
 ```
 
 ##Building on Linux## 
- * Development has moved over to client_generic
- * The current client is part of debian and ubuntu: http://packages.debian.org/sid/electricsheep http://packages.ubuntu.com/lucid/electricsheep so you can use the source from their package systems.
- * Or use http://electricsheep.org/makesheep.sh to build from our SVN.
- * See [http://community.electricsheep.org/node/271 forum]
+* sudo apt-get install subversion autoconf libtool libgtk2.0-dev libgl1-mesa-dev libavcodec-dev libavformat-dev libswscale-dev liblua5.1-0-dev libcurl4-openssl-dev libxml2-dev libjpeg8-dev libgtop2-dev libboost-dev libboost-filesystem-dev libboost-thread-dev libtinyxml-dev freeglut3-dev glee-dev
+* install wxWidgets 3.0
+* install from flam3 (./configure; make; sudo make install), and then:
+* Checkout client source and then ./autogen.sh; ./configure; make; sudo make install
 
 ##Building on MacOS X## 
  * Open client_generic/MacBuild/ElectricSheep-Xcode3.xcodeproj into Xcode 3.1.X (you need at least 10.5 for running it)
