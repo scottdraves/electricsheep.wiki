@@ -1,11 +1,19 @@
-##Getting the Source## 
-The project source is hosted at Source Forge, on the [[http://sourceforge.net/projects/electricsheep/|Electric Sheep]] project page, and is available through the [[http://sourceforge.net/svn/?group_id=68853|Subversion repository]]. If you browse the repository you will see that there are five folders under trunk. Their names and use are as follows:
-* client - the reference client, for linux
-* client_generic - new Windows client, also runs under Linux, intended to be portable
-* client_osx - MacOS X client
-* client_windoze - old Windows client
-* server - old version of the server
-The long term goal is to make client_generic a cross-platform build, which targets a number of platforms, including MacOS X which is currently being managed as a separate build.
+##Building on Linux## 
+* sudo apt-get install subversion autoconf libtool libgtk2.0-dev libgl1-mesa-dev libavcodec-dev libavformat-dev libswscale-dev liblua5.1-0-dev libcurl4-openssl-dev libxml2-dev libjpeg8-dev libgtop2-dev libboost-dev libboost-filesystem-dev libboost-thread-dev libtinyxml-dev freeglut3-dev glee-dev
+* install wxWidgets 3.0
+* install from flam3 (./configure; make; sudo make install), and then:
+* Checkout client source and then ./autogen.sh; ./configure; make; sudo make install
+
+##Building on MacOS X## 
+ * Open client_generic/MacBuild/ElectricSheep-Xcode3.xcodeproj into Xcode 3.1.X (you need at least 10.5 for running it)
+  * Or Open client_generic/MacBuild/ElectricSheep.xcodeproj into Xcode 4 (this will not build for macos 10.4)
+ * Target "ElectricSheepTestingApp" builds standalone application and "Screen Saver" one builds (wait for it...) screen saver module.
+ * execute this command: "cp -r MacBuild/build/Debug/proximus.bundle ~/Library/Screen\ Savers/"
+  * with Xcode 4, open the organizer to find the location of your derived data, and copy the proximus.bundle into place.
+ * Choose Build from Build Menu
+ * For Debug Active Build configuration the Screen Saver target will be built directly in ~/Library/Screen Savers folder so you can debug it directly
+ * For Release Configuration it will be build directly in the build folder at the same level as a project
+ * The all 32-bit targets are build using 10.4u SDK as a minimum system. 64-bit ones for 10.6 will be 10.6 minimum (64-bit screen saver exists only there).
 
 ##Building on MS-Windows## 
 ```
@@ -73,20 +81,3 @@ Use .bat script (http://electricsheep.org/prepare_libs.bat) to create .lib files
 Now you can build C:\esmsvc\MSVC\electricsheep.sln (main program) and/or C:\esmsvc\MSVC\SettingsGUI\SettingsGUI.sln (settings gui)
 Using installer from C:\esmsvc\InstallerMSVC will build installer package, after you copy appropriate files from DirectX SDK redist folder.
 ```
-
-##Building on Linux## 
-* sudo apt-get install subversion autoconf libtool libgtk2.0-dev libgl1-mesa-dev libavcodec-dev libavformat-dev libswscale-dev liblua5.1-0-dev libcurl4-openssl-dev libxml2-dev libjpeg8-dev libgtop2-dev libboost-dev libboost-filesystem-dev libboost-thread-dev libtinyxml-dev freeglut3-dev glee-dev
-* install wxWidgets 3.0
-* install from flam3 (./configure; make; sudo make install), and then:
-* Checkout client source and then ./autogen.sh; ./configure; make; sudo make install
-
-##Building on MacOS X## 
- * Open client_generic/MacBuild/ElectricSheep-Xcode3.xcodeproj into Xcode 3.1.X (you need at least 10.5 for running it)
-  * Or Open client_generic/MacBuild/ElectricSheep.xcodeproj into Xcode 4 (this will not build for macos 10.4)
- * Target "ElectricSheepTestingApp" builds standalone application and "Screen Saver" one builds (wait for it...) screen saver module.
- * execute this command: "cp -r MacBuild/build/Debug/proximus.bundle ~/Library/Screen\ Savers/"
-  * with Xcode 4, open the organizer to find the location of your derived data, and copy the proximus.bundle into place.
- * Choose Build from Build Menu
- * For Debug Active Build configuration the Screen Saver target will be built directly in ~/Library/Screen Savers folder so you can debug it directly
- * For Release Configuration it will be build directly in the build folder at the same level as a project
- * The all 32-bit targets are build using 10.4u SDK as a minimum system. 64-bit ones for 10.6 will be 10.6 minimum (64-bit screen saver exists only there).
