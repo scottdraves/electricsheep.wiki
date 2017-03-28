@@ -4,6 +4,8 @@
 * install from [flam3](https://github.com/scottdraves/flam3) (./configure; make; sudo make install), and then:
 * Checkout client source and then ./autogen.sh; ./configure; make; sudo make install
 
+For gentoo, see [#44](https://github.com/scottdraves/electricsheep/issues/44).
+
 ##Building on Mac OS X
  * Open client_generic/MacBuild/ElectricSheep-Xcode3.xcodeproj into Xcode 3.1.X (you need at least 10.5 for running it)
   * Or Open client_generic/MacBuild/ElectricSheep.xcodeproj into Xcode 4 (this will not build for macos 10.4)
