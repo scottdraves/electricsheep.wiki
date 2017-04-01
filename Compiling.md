@@ -38,6 +38,7 @@ Run bjam full build - requires ~5GB of space:
 bjam --build-type=complete stage
 
 Download libcurl and unpack it to folder c:\esmsvc\curl.
+Use Curl 7.52.1. Latest version is 7.53.1 and this version cases troubles.
 
 Edit file c:\esmsvc\curl\lib\makefile.vc9:
 ZLIBLIBS = zlib.lib
