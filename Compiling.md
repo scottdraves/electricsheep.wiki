@@ -5,6 +5,7 @@
 * Checkout client source and then ./autogen.sh; ./configure; make; sudo make install
 
 For gentoo, see [#44](https://github.com/scottdraves/electricsheep/issues/44).
+For fedora, see [#46](https://github.com/scottdraves/electricsheep/issues/46).
 
 # Building on Mac OS X
  * Open client_generic/MacBuild/ElectricSheep-Xcode3.xcodeproj into Xcode 3.1.X (you need at least 10.5 for running it)
