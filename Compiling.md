@@ -1,4 +1,13 @@
 # Building on Linux
+
+@Ichthyostega has provided a PPA with electric sheep for most recent versions of ubuntu:
+
+* sudo apt-add-repository ppa:ichthyo/zeug
+* sudo apt-get update
+* sudo apt-get install electricsheep
+
+From there, you may run it with `electricsheep` or configure it with `electricsheep-preferences`. If that does not work, try the following instructions for compiling from source.
+
 * `sudo apt-get install subversion autoconf libtool libgtk2.0-dev libgl1-mesa-dev libavcodec-dev libavformat-dev libswscale-dev liblua5.1-0-dev libcurl4-openssl-dev libxml2-dev libjpeg8-dev libgtop2-dev libboost-dev libboost-filesystem-dev libboost-thread-dev libtinyxml-dev freeglut3-dev glee-dev libwxgtk3.0-dev`
 * install from [flam3](https://github.com/scottdraves/flam3) (./configure; make; sudo make install), and then:
 * Checkout client source and then ./autogen.sh; ./configure; make; sudo make install
