@@ -1,6 +1,6 @@
 # Building on Linux
 
-@Ichthyostega has provided a PPA with electric sheep for most recent versions of ubuntu:
+[@Ichthyostega](https://github.com/Ichthyostega) has provided a PPA with electric sheep for most recent versions of ubuntu:
 
 * sudo apt-add-repository ppa:ichthyo/zeug
 * sudo apt-get update
